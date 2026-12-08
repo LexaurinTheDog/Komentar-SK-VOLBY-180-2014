@@ -334,7 +334,7 @@ Preskúmanie podpisovej listiny je pri komunálnych voľbách častým zdrojom s
 
 Ustanovenie § 173 upravuje zoznam zaregistrovaných kandidátov pre voľby do obecného zastupiteľstva. Obsahuje poradové číslo, meno, titul, vek, zamestnanie, navrhujúcu stranu alebo údaj o nezávislosti, číslo volebného obvodu a počet volených poslancov; kandidáti sa uvádzajú abecedne podľa priezviska (ods. 1). Na rozdiel od krajských volieb (§ 141) sa neuvádza obec trvalého pobytu, keďže všetci kandidáti musia mať trvalý pobyt v obci, v ktorej kandidujú.
 
-Obec uverejní zoznam najneskôr 25 dní pred voľbami spôsobom v mieste obvyklým (ods. 2) — napr. na úradnej tabuli, vo vývesných skrinkách alebo miestnym rozhlasom.
+Zoznam zverejňuje obec spôsobom v mieste obvyklým, a to aspoň 25 dní pred dňom volieb (ods. 2) — napr. na úradnej tabuli, vo vývesných skrinkách alebo miestnym rozhlasom.
 
 ### § 174 — Späťvzatie kandidátnej listiny, vzdanie sa a odvolanie kandidatúry pre voľby do obecného zastupiteľstva
 
@@ -474,7 +474,7 @@ Príklad: Kandidát prevezme rozhodnutie o nezaregistrovaní v pondelok. Návrh 
 >
 > (2) Obec uverejní zoznam zaregistrovaných kandidátov najneskôr 25 dní predo dňom konania volieb spôsobom v mieste obvyklým.
 
-Ustanovenie § 178 upravuje zoznam zaregistrovaných kandidátov na starostu. Obsahuje poradové číslo, meno, titul, vek, zamestnanie a navrhujúcu stranu alebo údaj o nezávislosti; kandidáti sa uvádzajú abecedne podľa priezviska (ods. 1). Obec uverejní zoznam najneskôr 25 dní pred voľbami spôsobom v mieste obvyklým (ods. 2).
+Ustanovenie § 178 upravuje zoznam zaregistrovaných kandidátov na starostu. Obsahuje poradové číslo, meno, titul, vek, zamestnanie a navrhujúcu stranu alebo údaj o nezávislosti; kandidáti sa uvádzajú abecedne podľa priezviska (ods. 1). Lehota na uverejnenie zoznamu (najneskôr 25 dní pred voľbami, spôsobom v mieste obvyklým, ods. 2) je zhodná s voľbami do obecného zastupiteľstva (§ 173 ods. 2), takže obec môže oba zoznamy zverejniť súčasne.
 
 Keďže obec tvorí pre voľbu starostu jeden obvod (§ 166 ods. 4), zoznam neobsahuje číslo obvodu ani počet volených osôb.
 
