@@ -298,6 +298,10 @@ Odseky 13 až 16 upravujú kontrolu zapisovateľom, výzvu na odstránenie nedos
 
 Príklad: Strana A podá listinu v obvode č. 1 samostatne a v obvode č. 2 chce kandidovať v koalícii so stranou B. Takáto kombinácia je neprípustná; listina v obvode č. 2 nebude spĺňať podmienky zákona.
 
+**Stav v čase rozhodovania komisie.** V bodoch 36 až 39 okresný súd posudzoval súbeh samostatnej a koaličnej kandidatúry v rôznych obvodoch toho istého zastupiteľstva. Keďže komisia už pri rozhodovaní vedela o späťvzatí jednej listiny, podľa súdu rozpor s odsekom 3 pominul. Uplynutie lehoty na podávanie listín na tomto závere nič nezmenilo.
+
+*Okresný súd Prešov, uznesenie zo dňa 16. 9. 2022, [12S/1/2022](https://obcan.justice.sk/content/public/item/6ddcec2f-c8e1-4fea-898a-77434e57274a), ECLI:SK:OSPO:2022:8022200469.1.*
+
 ### § 140 — Registrácia kandidátov pre voľby do zastupiteľstva
 
 **Znenie predpisu:**
@@ -365,6 +369,10 @@ Ustanovenie § 142 upravuje späťvzatie kandidátnej listiny, vzdanie sa a odvo
 Úkony sa doručujú predsedovi volebnej komisie kraja, ktorý zabezpečí ich zverejnenie vo volebných miestnostiach a bezodkladne o nich elektronicky informuje odborný sumarizačný útvar (ods. 3). Úkony sú neodvolateľné.
 
 Odsek 4 rozširuje následky aj na zrušenie strany alebo strany tvoriacej koalíciu po registrácii: údaje o kandidátovi ostávajú na lístku, ale pri prideľovaní mandátov sa na neho neprihliada. Hlasy pre takého kandidáta sú teda platné, nemôžu však viesť k jeho zvoleniu; mandát pripadne ďalšiemu kandidátovi v poradí.
+
+**Doručenie a nezvratnosť späťvzatia.** V bode 37 súd poukázal na to, že samotné rozhodnutie o nezaregistrovaní zachytilo doručenie späťvzatia predsedovi komisie. Keďže späťvzatie listiny už podľa odseku 3 nebolo možné odvolať, pôvodný súbeh listín v čase rozhodovania komisie netrval.
+
+*Okresný súd Prešov, uznesenie zo dňa 16. 9. 2022, [12S/1/2022](https://obcan.justice.sk/content/public/item/6ddcec2f-c8e1-4fea-898a-77434e57274a), ECLI:SK:OSPO:2022:8022200469.1.*
 
 ### § 143 — Hlasovacie lístky pre voľby do zastupiteľstva
 
